@@ -1,0 +1,27 @@
+# Default to a package-only repository: ignore everything unless explicitly
+# allowed below.
+*
+!*/
+
+# Package metadata and user-facing package docs.
+!.gitignore
+!pyproject.toml
+!README.md
+!THIRD_PARTY_LICENSES.md
+
+# Source package and tests.
+!src/
+!src/**
+!tests/
+!tests/**
+
+# Generated/local files that must stay out even under allowed directories.
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.env
+*.log
+**/.jlpt_cache.json
